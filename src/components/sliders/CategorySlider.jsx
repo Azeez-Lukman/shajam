@@ -76,10 +76,15 @@ export function CategorySlider({ category }) {
       {/* Category Header */}
       <div className="flex flex-col justify-between gap-6 border-b border-white/10 pb-6 md:flex-row md:items-end">
         <div className="max-w-2xl">
-          <div className="mb-2.5 inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.18em]">
+          <div className="mb-2.5 flex flex-wrap items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.18em]">
             <span className="text-gold">Category {category.number}</span>
             <span className="h-1 w-1 rounded-full bg-cyan" aria-hidden="true" />
             <span className="text-cyan">{category.name}</span>
+            {category.startingPrice && (
+              <span className="rounded-full border border-gold/35 bg-surface px-3 py-1 text-[11px] font-semibold normal-case tracking-normal text-gold">
+                {category.startingPrice}
+              </span>
+            )}
           </div>
           <h3
             id={`${category.id}-heading`}

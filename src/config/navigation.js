@@ -12,4 +12,5 @@ export const categoryNavLinks = [
   { id: 'automobiles', label: 'Automobiles', href: '#automobiles' },
   { id: 'electronics', label: 'Electronics', href: '#electronics' },
   { id: 'real-estate', label: 'Real Estate', href: '#real-estate' },
+  { id: 'home-appliances', label: 'Home Appliances', href: '#home-appliances' },
 ];

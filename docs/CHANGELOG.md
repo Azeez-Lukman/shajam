@@ -2,6 +2,29 @@
 
 All notable project milestones are recorded here.
 
+## [1.2.0] — Client-Approved Category Starting Prices (2026-12-27)
+### Added
+- Added centralized `startingPrice` field to all 6 categories in `src/data/services.js` (`Starting from ₦50,000` for Furniture & Electronics, `Starting from ₦40,000` for Gadgets, `Starting from ₦1,000,000` for Automobiles, `Price on enquiry` for Real Estate & Home Appliances).
+- Rendered clean gold-accented starting price badge in `CategorySlider` headers and added a transparent guide-price note in `ServicesSection`.
+
+### Changed (Furniture)
+- Replaced placeholder Furniture images with 4 real photos under `public/images/furniture/` (Luxury Upholstered Bed, Modern Sectional Sofa, Luxury Dining Set, Custom Wood Wardrobe).
+
+### Changed (Electronics)
+- Replaced placeholder Electronics images with 3 real photos under `public/images/electronics/` (Smart Televisions, Home Theatre Speaker System, Standing Fans).
+
+### Changed (Automobiles)
+- Replaced placeholder Automobiles images with 4 real photos under `public/images/automobiles/` (Mercedes-Benz Luxury SUVs, Toyota Pickup Trucks, Chevrolet Pickup Trucks, Sport Motorcycles).
+
+### Changed (Gadgets)
+- Replaced placeholder Gadgets images with 5 real product photos under `public/images/gadgets/` (Samsung Galaxy S24 Ultra, iPhone Collection, Business & Everyday Laptops, Over-Ear Wireless Headphones, Apple iPad Collection).
+
+## [1.1.0] — Added Home Appliances Service Category (2026-12-27)
+### Added
+- Added 6th service category **Home Appliances** (`#home-appliances`) with 4 real product photographs saved locally under `public/images/home-appliances/` (Twin-Tub Washing Machines, Front-Load Washer & Dryer Pair, Double-Door Refrigerators, Standing Gas Cookers).
+- Added Home Appliances to `src/config/navigation.js` (appears in category jump pills and Footer).
+- Updated `ServicesSection` heading to "Six Categories. Endless Possibilities."
+
 ## [1.0.2] — Simplified Full-Bleed Editorial Hero (2026-12-26)
 ### Changed
 - Removed the "Five Core Categories" box from `HeroSection` for a cleaner, simpler, more distinctive opening section.

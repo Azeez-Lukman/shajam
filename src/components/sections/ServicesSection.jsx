@@ -13,8 +13,8 @@ export function ServicesSection() {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow="Our Services"
-            title="Five Categories. Endless Possibilities."
-            description="Browse each collection independently below and reach out on WhatsApp about anything that catches your eye."
+            title="Six Categories. Endless Possibilities."
+            description="Browse each collection independently below and reach out on WhatsApp about anything that catches your eye. Guide starting prices vary by item, model, and condition (new or fairly used)."
           />
 
           {/* Quick Category Jump Pills */}

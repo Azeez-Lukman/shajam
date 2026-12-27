@@ -12,6 +12,7 @@ export const serviceCategories = [
     number: '01',
     name: 'Furniture',
     heading: 'Comfort Meets Elegance.',
+    startingPrice: 'Starting from ₦50,000',
     description:
       'Discover luxury beds, stylish sofas and furniture designed to transform your living space.',
     whatsappMessage:
@@ -20,42 +21,30 @@ export const serviceCategories = [
       {
         id: 'furniture-bed-01',
         title: 'Luxury Upholstered Bed',
-        description: 'Refined bedroom centerpiece built for comfort and timeless appeal.',
-        image:
-          'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=960&q=80',
-        alt: 'Luxury upholstered modern bed in a warm contemporary bedroom',
+        description: 'Refined channel-tufted bed frame designed for comfort and modern style.',
+        image: '/images/furniture/furniture-luxury-bed.jpg',
+        alt: 'Black channel-tufted luxury upholstered bed frame in a modern bedroom',
       },
       {
         id: 'furniture-sofa-01',
-        title: 'Contemporary Living Room Sofa',
-        description: 'Inviting seating designed to anchor modern lounges and living rooms.',
-        image:
-          'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=960&q=80',
-        alt: 'Contemporary upholstered sofa styled in a minimalist living room',
-      },
-      {
-        id: 'furniture-bedroom-01',
-        title: 'Modern Bedroom Suite',
-        description: 'Coordinated beds, bedside pieces, and warm ambient finishes.',
-        image:
-          'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern bedroom suite featuring a padded headboard and clean furnishings',
-      },
-      {
-        id: 'furniture-lounge-01',
-        title: 'Executive Lounge Seating',
-        description: 'Statement chairs and coffee table arrangements for hosting in style.',
-        image:
-          'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=960&q=80',
-        alt: 'Bright living room lounge seating arrangement with modern sofa and table',
+        title: 'Modern Sectional Sofa',
+        description: 'Spacious U-shaped lounge sofa with built-in wooden side shelf finish.',
+        image: '/images/furniture/furniture-sectional-sofa.jpg',
+        alt: 'Grey textured modern U-shaped sectional sofa with integrated wood armrest tray',
       },
       {
         id: 'furniture-dining-01',
-        title: 'Dining & Living Ensemble',
-        description: 'Balanced wood and fabric pieces suited for everyday family living.',
-        image:
-          'https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern wooden dining table and upholstered chairs in a stylish interior',
+        title: 'Luxury Dining Set',
+        description: 'Marble-top dining table paired with plush tufted chairs for hosting.',
+        image: '/images/furniture/furniture-dining-set.jpg',
+        alt: 'White marble-top dining table with six tufted tan and espresso chairs',
+      },
+      {
+        id: 'furniture-wardrobe-01',
+        title: 'Custom Wood Wardrobe',
+        description: 'Full-height wardrobe featuring closed cabinets, drawers, and display shelving.',
+        image: '/images/furniture/furniture-wardrobe.jpg',
+        alt: 'Light woodgrain full-height built-in wardrobe with open corner shelves and drawers',
       },
     ],
   },
@@ -64,50 +53,46 @@ export const serviceCategories = [
     number: '02',
     name: 'Gadgets',
     heading: 'Stay Connected. Stay Ahead.',
+    startingPrice: 'Starting from ₦40,000',
     description:
       'Explore smartphones, laptops and everyday technology designed to keep you connected and productive.',
     whatsappMessage:
       "Hello Shajam, I'm interested in your gadgets. Kindly share available options.",
     items: [
       {
-        id: 'gadgets-phone-01',
-        title: 'Modern Smartphones',
-        description: 'Sleek everyday handsets suited for communication, work, and media.',
-        image:
-          'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=960&q=80',
-        alt: 'Close-up of a modern smartphone resting on a clean desk surface',
+        id: 'gadgets-samsung-01',
+        title: 'Samsung Galaxy S24 Ultra',
+        description: 'Boxed flagship smartphones in multiple colour finishes with stylus support.',
+        image: '/images/gadgets/gadgets-galaxy-s24-ultra.jpg',
+        alt: 'Four Samsung Galaxy S24 Ultra smartphones with stylus and boxes in multiple colours',
+      },
+      {
+        id: 'gadgets-iphones-01',
+        title: 'iPhone Collection',
+        description: 'Wide range of modern smartphones in popular colour options and styles.',
+        image: '/images/gadgets/gadgets-iphones-collection.jpg',
+        alt: 'Showcase display of modern iPhones in assorted colour finishes',
       },
       {
         id: 'gadgets-laptop-01',
         title: 'Business & Everyday Laptops',
-        description: 'Portable computing options for professionals, students, and creatives.',
-        image:
-          'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=960&q=80',
-        alt: 'Open sleek laptop computer on a minimalist wooden workspace',
-      },
-      {
-        id: 'gadgets-workspace-01',
-        title: 'Computing Setups',
-        description: 'Clean desktop and workstation gear designed for focused productivity.',
-        image:
-          'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern slim laptop in a softly lit workspace environment',
-      },
-      {
-        id: 'gadgets-tablet-01',
-        title: 'Tablets & Mobile Devices',
-        description: 'Versatile touch devices for reading, presentations, and travel.',
-        image:
-          'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=960&q=80',
-        alt: 'Sleek modern tablet computer displayed on a flat surface',
+        description: 'Reliable portable laptops suited for professionals, students, and daily work.',
+        image: '/images/gadgets/gadgets-hp-laptops.jpg',
+        alt: 'Stack of silver HP laptops ready for work and everyday computing',
       },
       {
         id: 'gadgets-accessories-01',
-        title: 'Audio & Tech Accessories',
-        description: 'Headphones and practical everyday companions for your devices.',
-        image:
-          'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=960&q=80',
-        alt: 'Over-ear wireless headphones photographed against a clean backdrop',
+        title: 'Over-Ear Wireless Headphones',
+        description: 'Boxed over-ear wireless headphones available across sleek colour finishes.',
+        image: '/images/gadgets/gadgets-wireless-headphones.jpg',
+        alt: 'Boxes of over-ear wireless headphones in multiple colours including black, red, green, blue, and silver',
+      },
+      {
+        id: 'gadgets-ipad-01',
+        title: 'Apple iPad Collection',
+        description: 'Lightweight tablets in vibrant finishes suited for study, work, and media.',
+        image: '/images/gadgets/gadgets-ipad-collection.jpg',
+        alt: 'Four Apple iPads arranged in blue, silver, yellow, and pink colour finishes',
       },
     ],
   },
@@ -116,50 +101,39 @@ export const serviceCategories = [
     number: '03',
     name: 'Automobiles',
     heading: 'Find Your Next Drive.',
+    startingPrice: 'Starting from ₦1,000,000',
     description:
       'Explore vehicles that combine comfort, performance and style.',
     whatsappMessage:
       "Hello Shajam, I'd like to enquire about your available vehicles.",
     items: [
       {
-        id: 'auto-suv-01',
-        title: 'Executive SUVs',
-        description: 'Spacious utility vehicles offering road presence and cabin comfort.',
-        image:
-          'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern executive SUV parked outdoors in soft daylight',
+        id: 'auto-mercedes-01',
+        title: 'Mercedes-Benz Luxury SUVs',
+        description: 'Sleek performance SUVs combining road presence with executive comfort.',
+        image: '/images/automobiles/automobiles-mercedes-suv.jpg',
+        alt: 'Black Mercedes-Benz luxury coupe SUV parked outside a modern building',
       },
       {
-        id: 'auto-sedan-01',
-        title: 'Contemporary Sedans',
-        description: 'Balanced styling and refined interiors for daily commuting.',
-        image:
-          'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=960&q=80',
-        alt: 'Sleek modern sedan photographed from a three-quarter front angle',
+        id: 'auto-toyota-01',
+        title: 'Toyota Pickup Trucks',
+        description: 'Bold full-size utility trucks built for capability, space, and style.',
+        image: '/images/automobiles/automobiles-toyota-truck.jpg',
+        alt: 'Blue Toyota pickup truck with doors open inside a bright showroom',
       },
       {
-        id: 'auto-luxury-01',
-        title: 'Luxury Automobiles',
-        description: 'Distinctive vehicles tailored for drivers who appreciate fine detail.',
-        image:
-          'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=960&q=80',
-        alt: 'Dark luxury coupe parked on an open asphalt road',
+        id: 'auto-chevy-01',
+        title: 'Chevrolet Pickup Trucks',
+        description: 'Heavy-duty pickup trucks featuring aggressive styling and rugged stance.',
+        image: '/images/automobiles/automobiles-chevy-pickup.jpg',
+        alt: 'Dark Chevrolet single-cab pickup truck inside a bright indoor showroom',
       },
       {
-        id: 'auto-interior-01',
-        title: 'Refined Driver Cabins',
-        description: 'Modern dashboards, supportive seating, and intuitive controls.',
-        image:
-          'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern automobile exterior styled along a clean urban street',
-      },
-      {
-        id: 'auto-crossover-01',
-        title: 'Versatile Crossovers',
-        description: 'Practical everyday options blending agility with generous space.',
-        image:
-          'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern crossover SUV driving along a scenic paved road',
+        id: 'auto-bike-01',
+        title: 'Sport Motorcycles',
+        description: 'Modern sport bikes crafted for agile performance and head-turning looks.',
+        image: '/images/automobiles/automobiles-sport-bike.jpg',
+        alt: 'Blue and black Yamaha sport motorcycle parked outdoors',
       },
     ],
   },
@@ -168,6 +142,7 @@ export const serviceCategories = [
     number: '04',
     name: 'Electronics',
     heading: 'Power Your Everyday Living.',
+    startingPrice: 'Starting from ₦50,000',
     description:
       'Discover televisions, household appliances, generators and practical solutions for everyday living.',
     whatsappMessage:
@@ -176,42 +151,23 @@ export const serviceCategories = [
       {
         id: 'elec-tv-01',
         title: 'Smart Televisions',
-        description: 'Crisp widescreen displays built to elevate home entertainment.',
-        image:
-          'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=960&q=80',
-        alt: 'Wall-mounted smart flat-screen television in a modern living room',
+        description: 'Crisp widescreen smart TVs built to elevate everyday home entertainment.',
+        image: '/images/electronics/electronics-smart-tv.jpg',
+        alt: 'Modern widescreen smart television displaying streaming apps',
       },
       {
-        id: 'elec-fridge-01',
-        title: 'Refrigerators & Cooling',
-        description: 'Practical kitchen appliances suited for modern homes and offices.',
-        image:
-          'https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=960&q=80',
-        alt: 'Stainless steel refrigerator inside a clean contemporary kitchen',
+        id: 'elec-audio-01',
+        title: 'Home Theatre Speaker System',
+        description: 'Multi-speaker sound systems designed for rich bass and immersive audio.',
+        image: '/images/electronics/electronics-home-theatre.jpg',
+        alt: 'Black home theatre subwoofer and surround speaker system with blue LED accents',
       },
       {
-        id: 'elec-washer-01',
-        title: 'Washing Machines',
-        description: 'Efficient laundry solutions designed for busy everyday households.',
-        image:
-          'https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=960&q=80',
-        alt: 'Modern front-load washing machine in a bright laundry area',
-      },
-      {
-        id: 'elec-kitchen-01',
-        title: 'Home & Kitchen Appliances',
-        description: 'Essential everyday appliances that simplify household routines.',
-        image:
-          'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=960&q=80',
-        alt: 'Contemporary kitchen equipped with modern built-in household appliances',
-      },
-      {
-        id: 'elec-power-01',
-        title: 'Power & Generator Solutions',
-        description: 'Backup power options to help keep homes and workspaces running.',
-        image:
-          'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=960&q=80',
-        alt: 'Electrical power infrastructure representing home and business backup power solutions',
+        id: 'elec-fans-01',
+        title: 'Standing Fans',
+        description: 'Durable high-airflow standing fans suited for homes, shops, and offices.',
+        image: '/images/electronics/electronics-standing-fans.jpg',
+        alt: 'Three black standing pedestal fans with metal blades',
       },
     ],
   },
@@ -220,6 +176,7 @@ export const serviceCategories = [
     number: '05',
     name: 'Real Estate',
     heading: 'Spaces Worth Calling Home.',
+    startingPrice: 'Price on enquiry',
     description:
       'Explore modern houses and properties that bring comfort, convenience and value.',
     whatsappMessage:
@@ -264,6 +221,47 @@ export const serviceCategories = [
         image:
           'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=960&q=80',
         alt: 'Modern executive residence with clean white exterior and swimming pool',
+      },
+    ],
+  },
+  {
+    id: 'home-appliances',
+    number: '06',
+    name: 'Home Appliances',
+    heading: 'Built for Everyday Comfort.',
+    startingPrice: 'Price on enquiry',
+    description:
+      'Explore washing machines, refrigerators, gas cookers and essential appliances for your home.',
+    whatsappMessage:
+      "Hello Shajam, I'm interested in your home appliances collection. Kindly share more details.",
+    items: [
+      {
+        id: 'ha-twin-tub-01',
+        title: 'Twin-Tub Washing Machines',
+        description: 'Practical semi-automatic washers suited for everyday family laundry.',
+        image: '/images/home-appliances/home-appliances-twin-tub-washer.jpg',
+        alt: 'Row of white and green twin-tub washing machines in store',
+      },
+      {
+        id: 'ha-front-load-01',
+        title: 'Front-Load Washer & Dryer Pair',
+        description: 'Modern front-loading laundry units designed for clean, efficient care.',
+        image: '/images/home-appliances/home-appliances-front-load-pair.jpg',
+        alt: 'Pair of dark navy front-load washing machine and dryer units',
+      },
+      {
+        id: 'ha-fridge-01',
+        title: 'Double-Door Refrigerators',
+        description: 'Stainless-finish refrigerators offering generous everyday cooling and freezer space.',
+        image: '/images/home-appliances/home-appliances-double-door-fridge.jpg',
+        alt: 'Row of silver stainless double-door refrigerators in store',
+      },
+      {
+        id: 'ha-cooker-01',
+        title: 'Standing Gas Cookers',
+        description: 'Multi-burner stainless gas cookers with built-in oven compartments for daily cooking.',
+        image: '/images/home-appliances/home-appliances-gas-cooker.jpg',
+        alt: 'Pair of stainless steel standing gas cookers with glass oven doors',
       },
     ],
   },
