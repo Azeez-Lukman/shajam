@@ -1,0 +1,74 @@
+# Changelog — Shajam Marketing Agency
+
+All notable project milestones are recorded here.
+
+## [1.0.2] — Simplified Full-Bleed Editorial Hero (2026-12-26)
+### Changed
+- Removed the "Five Core Categories" box from `HeroSection` for a cleaner, simpler, more distinctive opening section.
+- Added a full-bleed luxury contemporary background photograph configured centrally in `src/config/brand.js` (`heroImageSrc`) with smooth directional Midnight Navy overlays for strong readability.
+
+## [1.0.1] — Official Business Card Assets & Clean Background (2026-12-26)
+### Added
+- Extracted official gold/cyan `S` emblem (`public/images/branding/shajam-s-mark.png`, transparent background) from the supplied Shajam business card and wired it into `BrandLogo` and site favicon.
+- Extracted official QR code (`public/images/branding/shajam-card-qr.png`, high-contrast Midnight Navy on Pure White with quiet zone) from the back of the business card and wired it into `ContactSection`.
+
+### Changed
+- Removed the graph-like grid background pattern (`.shajam-grid-pattern`) from `src/index.css`, `HeroSection`, `ServicesSection`, and `HowItWorksSection` for a cleaner, more authentic editorial finish.
+- Removed decorative floating circle outlines from `HeroSection`.
+
+## [1.0.0] — Phase 6: Final Documentation & Handover (2026-12-26)
+### Completed
+- Finalized root `README.md` with complete installation, build, architecture, asset replacement, contact, and static deployment instructions (Netlify, Vercel, Cloudflare Pages).
+- Marked Phase 6 complete in `docs/IMPLEMENTATION_PLAN.md`.
+- Confirmed all 13 documentation files in `docs/` are accurate and aligned with the final codebase.
+
+## [0.5.0] — Phase 5: Polish, Testing & Optimisation (2026-12-26)
+### Added
+- Added Open Graph and Twitter Card SEO metadata in `index.html`.
+- Added accessible keyboard skip-to-content link in `src/App.jsx`.
+
+### Verified
+- `npm run build` passed in `4.18s` (`dist/index.html` 1.84 kB, CSS 32.96 kB, JS 275.38 kB).
+- All 25 curated placeholder image URLs returned HTTP `200`.
+- Preview server (`http://localhost:4173`) served index (`200`) and QR code SVG (`200`, `8,556 bytes`).
+- Updated `docs/TESTING_CHECKLIST.md` with honest verification status (interactive Chrome DevTools check pending user enabling remote debugging or manual review).
+
+## [0.4.0] — Phase 4: Integrations & Interactions (2026-12-26)
+### Added
+- Generated local vector QR code asset `public/images/branding/shajam-whatsapp-qr.svg` encoding `https://wa.me/2348106257551` (Midnight Navy `#0B1622` on Pure White `#FFFFFF`, Error Correction M).
+- Added `whatsappQrSrc` and `whatsappQrAlt` to `src/config/brand.js`.
+- Built `src/components/ui/WhatsAppQRCode.jsx` and wired it into `ContactSection` in `src/App.jsx`.
+- Verified all WhatsApp click-to-chat URLs (default, category, and item-level encoding) and telephone link (`tel:+2347074145948`).
+
+## [0.3.0] — Phase 3: Product Category Showcases (2026-12-26)
+### Added
+- Created centralized `src/data/services.js` containing all 5 categories (Furniture, Gadgets, Automobiles, Electronics, Real Estate) with 25 curated placeholder items and pre-filled WhatsApp enquiry messages.
+- Built `ProductCard`, `SliderControls`, and independent `CategorySlider` with responsive 1/2/3 card layouts, touch/swipe support, keyboard arrow navigation, and dot indicators.
+- Built `ServicesSection` with quick category jump navigation and mounted it in `src/App.jsx`.
+
+## [0.2.0] — Phase 2: Core Website Structure (2026-12-26)
+### Added
+- Created `useActiveSection` hook using `IntersectionObserver` for active navigation states.
+- Built `BrandLogo`, sticky `Navbar`, and accessible `MobileMenu` (`Escape` key close, ARIA attributes).
+- Built `HeroSection`, `AboutSection`, `WhyShajamSection`, `HowItWorksSection`, `ContactSection` (with `qrSlot` ready for Phase 4), and `Footer`.
+- Wired complete single-page layout skeleton in `src/App.jsx` with `#services` anchor placeholder for Phase 3.
+
+## [0.1.0] — Phase 1: Project Setup & Design System (2026-12-26)
+### Added
+- Configured Vite (`vite.config.js`), React 19, Tailwind CSS v4 (`@tailwindcss/vite`), and Lucide React in `package.json`.
+- Added SEO metadata, Google Fonts (`Plus Jakarta Sans` & `Inter`), and custom `public/favicon.svg` in `index.html`.
+- Defined centralized brand colour tokens (`#0B1622`, `#111F2D`, `#F5C900`, `#18B8E8`, `#FFFFFF`, `#AAB5C0`), subtle geometric grid pattern, focus-visible styles, and reduced-motion rules in `src/index.css`.
+- Created centralized config modules: `src/config/brand.js`, `src/config/contacts.js`, `src/config/navigation.js`.
+- Created URL-encoded WhatsApp helper utility in `src/utils/whatsapp.js`.
+- Built reusable UI primitives: `Container`, `Button`, `SectionHeading`, and `SafeImage` (with error fallback).
+
+## [0.0.0] — Phase 0: Discovery & Foundation (2026-12-26)
+### Added
+- Created complete project directory skeleton (`public/images/*`, `docs/`, `src/*`).
+- Added all 13 project documentation files under `docs/`.
+- Added root `README.md` and `.gitignore`.
+
+### Notes
+- Verified empty initial workspace (`c:\Users\USER\Documents\shajam`).
+- Verified installed toolchain: Node.js `v24.18.0`, npm `11.16.0`.
+- Confirmed no standalone Shajam logo or business card image file was present in the workspace; documented interim text-based wordmark strategy until assets are supplied.
