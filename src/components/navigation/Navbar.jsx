@@ -5,6 +5,7 @@ import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { useActiveSection } from '../../hooks/useActiveSection';
 import { Container } from '../layout/Container';
 import { Button } from '../ui/Button';
+import { ThemeToggle } from '../ui/ThemeToggle';
 import { BrandLogo } from './BrandLogo';
 import { MobileMenu } from './MobileMenu';
 
@@ -49,7 +50,8 @@ export function Navbar() {
             </ul>
           </nav>
 
-          <div className="hidden items-center lg:flex">
+          <div className="hidden items-center gap-3 lg:flex">
+            <ThemeToggle />
             <Button
               as="a"
               href={buildWhatsAppUrl()}
@@ -63,20 +65,23 @@ export function Navbar() {
             </Button>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setMenuOpen((prev) => !prev)}
-            aria-expanded={menuOpen}
-            aria-controls="mobile-navigation"
-            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 bg-surface text-white transition-colors hover:border-gold hover:text-gold lg:hidden cursor-pointer"
-          >
-            {menuOpen ? (
-              <X className="h-5 w-5" aria-hidden="true" />
-            ) : (
-              <Menu className="h-5 w-5" aria-hidden="true" />
-            )}
-          </button>
+          <div className="flex items-center gap-2 lg:hidden">
+            <ThemeToggle />
+            <button
+              type="button"
+              onClick={() => setMenuOpen((prev) => !prev)}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-navigation"
+              aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-surface text-white transition-colors hover:border-gold hover:text-gold cursor-pointer"
+            >
+              {menuOpen ? (
+                <X className="h-5 w-5" aria-hidden="true" />
+              ) : (
+                <Menu className="h-5 w-5" aria-hidden="true" />
+              )}
+            </button>
+          </div>
         </div>
       </Container>
 

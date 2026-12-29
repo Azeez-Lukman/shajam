@@ -27,7 +27,12 @@ export function ProductCard({ item, categoryMessage }) {
           </p>
         )}
 
-        <div className="mt-5 pt-4 border-t border-white/8">
+        <div className="mt-5 border-t border-white/8 pt-4">
+          {item.price && (
+            <p className="mb-3 font-display text-sm font-bold tracking-tight text-gold sm:text-[15px]">
+              {item.price}
+            </p>
+          )}
           <a
             href={enquiryUrl}
             target="_blank"

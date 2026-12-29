@@ -7,6 +7,7 @@ import { HowItWorksSection } from './components/sections/HowItWorksSection';
 import { ContactSection } from './components/sections/ContactSection';
 import { Footer } from './components/layout/Footer';
 import { WhatsAppQRCode } from './components/ui/WhatsAppQRCode';
+import { BackToTop } from './components/ui/BackToTop';
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <BackToTop />
     </div>
   );
 }

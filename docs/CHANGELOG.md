@@ -2,6 +2,15 @@
 
 All notable project milestones are recorded here.
 
+## [2.0.0] — Rebrand to Dogare E-Commerce & Dark/Light Theme Switch (2026-12-28)
+### Added
+- Extracted transparent **Dogare** cyan & gold `D` shopping-bag emblem (`public/images/branding/dogare-d-mark.png`) and updated site favicon.
+- Added accessible, persistent Dark / Light (white) theme toggle (`src/components/ui/ThemeToggle.jsx`) in desktop and mobile navigation, using high-contrast professional palettes in `src/index.css` (`localStorage` key `dogare-theme`, zero flash inline loader in `index.html`).
+
+### Changed
+- Rebranded all visible copy, navigation (`Why Dogare`), metadata, WhatsApp messages, and package name from **Shajam Marketing Agency** to **Dogare E-Commerce**.
+- Preserved high-contrast dark navy overlay and crisp white text over the full-bleed Hero photograph in both dark and light modes.
+
 ## [1.2.0] — Client-Approved Category Starting Prices (2026-12-27)
 ### Added
 - Added centralized `startingPrice` field to all 6 categories in `src/data/services.js` (`Starting from ₦50,000` for Furniture & Electronics, `Starting from ₦40,000` for Gadgets, `Starting from ₦1,000,000` for Automobiles, `Price on enquiry` for Real Estate & Home Appliances).

@@ -17,9 +17,9 @@ export function ContactSection({ qrSlot }) {
             {/* Copy & CTAs */}
             <div className="lg:col-span-8">
               <SectionHeading
-                eyebrow="Contact Shajam"
+                eyebrow="Contact Dogare"
                 title="Let's Help You Find What You Need."
-                description="Have something in mind? Whether it's furniture, gadgets, a vehicle, electronics or property, Shajam is just a message away."
+                description="Have something in mind? Whether it's furniture, gadgets, a vehicle, electronics or property, Dogare is just a message away."
               />
 
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -79,7 +79,7 @@ export function ContactSection({ qrSlot }) {
                   size="lg"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
-                  Call Shajam
+                  Call Dogare
                 </Button>
               </div>
             </div>

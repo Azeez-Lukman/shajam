@@ -16,7 +16,7 @@ const highlights = [
   {
     icon: MessageSquare,
     title: 'Direct Enquiries',
-    detail: 'Reach Shajam directly via WhatsApp or telephone with zero friction.',
+    detail: 'Reach Dogare directly via WhatsApp or telephone with zero friction.',
   },
 ];
 
@@ -30,12 +30,12 @@ export function AboutSection() {
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-7">
             <SectionHeading
-              eyebrow="About Shajam"
+              eyebrow="About Dogare"
               title="More Than a Marketplace. Your Everyday Connection to Quality."
             />
             <div className="mt-6 space-y-4 text-base leading-relaxed text-slate sm:text-lg">
               <p>
-                Shajam Marketing Agency brings multiple product categories under
+                Dogare E-Commerce brings multiple product categories under
                 one roof, making it easier to discover products and opportunities
                 that match your needs and preferences.
               </p>

@@ -1,8 +1,8 @@
 /**
- * Centralized product category & placeholder image catalog for Shajam Marketing Agency.
+ * Centralized product category & image catalog for Dogare E-Commerce.
  *
  * TO REPLACE PLACEHOLDER IMAGES:
- * 1. Save real Shajam photos into /public/images/<category-id>/
+ * 1. Save real Dogare photos into /public/images/<category-id>/
  * 2. Update the `image` field below to e.g. '/images/furniture/bed-01.webp'
  * 3. Keep titles and descriptions factual (no invented prices, stock, or warranties).
  */
@@ -16,12 +16,13 @@ export const serviceCategories = [
     description:
       'Discover luxury beds, stylish sofas and furniture designed to transform your living space.',
     whatsappMessage:
-      "Hello Shajam, I'm interested in your furniture collection. Kindly share more details.",
+      "Hello Dogare, I'm interested in your furniture collection. Kindly share more details.",
     items: [
       {
         id: 'furniture-bed-01',
         title: 'Luxury Upholstered Bed',
         description: 'Refined channel-tufted bed frame designed for comfort and modern style.',
+        price: 'Starting from ₦55,000',
         image: '/images/furniture/furniture-luxury-bed.jpg',
         alt: 'Black channel-tufted luxury upholstered bed frame in a modern bedroom',
       },
@@ -29,6 +30,7 @@ export const serviceCategories = [
         id: 'furniture-sofa-01',
         title: 'Modern Sectional Sofa',
         description: 'Spacious U-shaped lounge sofa with built-in wooden side shelf finish.',
+        price: 'Starting from ₦50,000',
         image: '/images/furniture/furniture-sectional-sofa.jpg',
         alt: 'Grey textured modern U-shaped sectional sofa with integrated wood armrest tray',
       },
@@ -43,6 +45,7 @@ export const serviceCategories = [
         id: 'furniture-wardrobe-01',
         title: 'Custom Wood Wardrobe',
         description: 'Full-height wardrobe featuring closed cabinets, drawers, and display shelving.',
+        price: 'Starting from ₦50,000',
         image: '/images/furniture/furniture-wardrobe.jpg',
         alt: 'Light woodgrain full-height built-in wardrobe with open corner shelves and drawers',
       },
@@ -57,7 +60,7 @@ export const serviceCategories = [
     description:
       'Explore smartphones, laptops and everyday technology designed to keep you connected and productive.',
     whatsappMessage:
-      "Hello Shajam, I'm interested in your gadgets. Kindly share available options.",
+      "Hello Dogare, I'm interested in your gadgets. Kindly share available options.",
     items: [
       {
         id: 'gadgets-samsung-01',
@@ -70,6 +73,7 @@ export const serviceCategories = [
         id: 'gadgets-iphones-01',
         title: 'iPhone Collection',
         description: 'Wide range of modern smartphones in popular colour options and styles.',
+        price: 'Starting from ₦100,000',
         image: '/images/gadgets/gadgets-iphones-collection.jpg',
         alt: 'Showcase display of modern iPhones in assorted colour finishes',
       },
@@ -77,6 +81,7 @@ export const serviceCategories = [
         id: 'gadgets-laptop-01',
         title: 'Business & Everyday Laptops',
         description: 'Reliable portable laptops suited for professionals, students, and daily work.',
+        price: 'Starting from ₦80,000',
         image: '/images/gadgets/gadgets-hp-laptops.jpg',
         alt: 'Stack of silver HP laptops ready for work and everyday computing',
       },
@@ -91,6 +96,7 @@ export const serviceCategories = [
         id: 'gadgets-ipad-01',
         title: 'Apple iPad Collection',
         description: 'Lightweight tablets in vibrant finishes suited for study, work, and media.',
+        price: 'Starting from ₦70,000',
         image: '/images/gadgets/gadgets-ipad-collection.jpg',
         alt: 'Four Apple iPads arranged in blue, silver, yellow, and pink colour finishes',
       },
@@ -105,7 +111,7 @@ export const serviceCategories = [
     description:
       'Explore vehicles that combine comfort, performance and style.',
     whatsappMessage:
-      "Hello Shajam, I'd like to enquire about your available vehicles.",
+      "Hello Dogare, I'd like to enquire about your available vehicles.",
     items: [
       {
         id: 'auto-mercedes-01',
@@ -146,12 +152,13 @@ export const serviceCategories = [
     description:
       'Discover televisions, household appliances, generators and practical solutions for everyday living.',
     whatsappMessage:
-      "Hello Shajam, I'm interested in your electronics collection.",
+      "Hello Dogare, I'm interested in your electronics collection.",
     items: [
       {
         id: 'elec-tv-01',
         title: 'Smart Televisions',
         description: 'Crisp widescreen smart TVs built to elevate everyday home entertainment.',
+        price: 'Starting from ₦70,000',
         image: '/images/electronics/electronics-smart-tv.jpg',
         alt: 'Modern widescreen smart television displaying streaming apps',
       },
@@ -180,7 +187,7 @@ export const serviceCategories = [
     description:
       'Explore modern houses and properties that bring comfort, convenience and value.',
     whatsappMessage:
-      "Hello Shajam, I'd like to enquire about your available properties.",
+      "Hello Dogare, I'd like to enquire about your available properties.",
     items: [
       {
         id: 're-house-01',
@@ -233,7 +240,7 @@ export const serviceCategories = [
     description:
       'Explore washing machines, refrigerators, gas cookers and essential appliances for your home.',
     whatsappMessage:
-      "Hello Shajam, I'm interested in your home appliances collection. Kindly share more details.",
+      "Hello Dogare, I'm interested in your home appliances collection. Kindly share more details.",
     items: [
       {
         id: 'ha-twin-tub-01',

@@ -25,11 +25,11 @@ export function BrandLogo({ className = '', showSubtext = true }) {
       )}
       <span className="flex flex-col leading-none">
         <span className="font-display text-lg font-extrabold tracking-[0.04em] text-white sm:text-xl">
-          Shajam
+          Dogare
         </span>
         {showSubtext && (
-          <span className="mt-0.5 text-[10px] font-medium tracking-[0.06em] text-gold sm:text-[11px]">
-            Marketing Agency
+          <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.14em] text-gold sm:text-[10px]">
+            E-Commerce
           </span>
         )}
       </span>

@@ -4,7 +4,7 @@ export const contacts = {
     international: '2348106257551',
     baseUrl: 'https://wa.me/2348106257551',
     defaultMessage:
-      "Hello Shajam, I'd like to make an enquiry about your products and services.",
+      "Hello Dogare, I'd like to make an enquiry about your products and services.",
   },
   phone: {
     display: '07074145948',

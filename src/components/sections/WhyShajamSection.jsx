@@ -37,13 +37,13 @@ const pillars = [
 export function WhyShajamSection() {
   return (
     <section
-      id="why-shajam"
+      id="why-dogare"
       className="border-b border-white/10 bg-surface py-16 sm:py-20 lg:py-24"
     >
       <Container>
         <SectionHeading
-          eyebrow="Why Shajam"
-          title="Why Make Shajam Your First Stop?"
+          eyebrow="Why Dogare"
+          title="Why Make Dogare Your First Stop?"
           align="center"
         />
 

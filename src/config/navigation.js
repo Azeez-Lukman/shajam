@@ -2,7 +2,7 @@ export const navLinks = [
   { id: 'home', label: 'Home', href: '#home' },
   { id: 'about', label: 'About', href: '#about' },
   { id: 'services', label: 'Our Services', href: '#services' },
-  { id: 'why-shajam', label: 'Why Shajam', href: '#why-shajam' },
+  { id: 'why-dogare', label: 'Why Dogare', href: '#why-dogare' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
