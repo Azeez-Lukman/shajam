@@ -1,25 +1,55 @@
+import { useEffect, useState } from 'react';
 import { ArrowDownRight, MessageCircle } from 'lucide-react';
 import { brand } from '../../config/brand';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { Container } from '../layout/Container';
 import { Button } from '../ui/Button';
 
+const SLIDE_INTERVAL_MS = 5500;
+
 export function HeroSection() {
+  const slides = brand.heroImages ?? [];
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    if (slides.length <= 1) return undefined;
+    if (
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return undefined;
+    }
+
+    const timer = window.setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % slides.length);
+    }, SLIDE_INTERVAL_MS);
+
+    return () => window.clearInterval(timer);
+  }, [slides.length]);
+
   return (
     <section
       id="home"
-      className="relative flex min-h-[560px] items-center overflow-hidden border-b border-white/10 bg-navy lg:min-h-[650px]"
+      className="relative flex min-h-[560px] items-center overflow-hidden border-b border-white/10 bg-[#0B1622] lg:min-h-[650px]"
     >
-      {/* Full-bleed editorial background image */}
-      {brand.heroImageSrc && (
-        <img
-          src={brand.heroImageSrc}
-          alt={brand.heroImageAlt}
-          fetchPriority="high"
-          decoding="async"
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
-      )}
+      {/* Smooth crossfading editorial background images */}
+      {slides.map((slide, index) => {
+        const isActive = index === activeIndex;
+        return (
+          <img
+            key={slide.src}
+            src={slide.src}
+            alt={isActive ? slide.alt : ''}
+            aria-hidden={!isActive}
+            fetchPriority={index === 0 ? 'high' : 'auto'}
+            loading={index === 0 ? 'eager' : 'lazy'}
+            decoding="async"
+            className={`absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-[1400ms] ease-in-out ${
+              isActive ? 'opacity-100' : 'opacity-0'
+            }`}
+          />
+        );
+      })}
 
       {/* Controlled navy editorial overlay for crisp contrast and warmth */}
       <div
@@ -75,6 +105,32 @@ export function HeroSection() {
           </div>
         </div>
       </Container>
+
+      {/* Subtle slide indicators */}
+      {slides.length > 1 && (
+        <div
+          className="absolute bottom-6 right-6 z-10 flex items-center gap-2 sm:right-10"
+          aria-label="Hero background scenes"
+        >
+          {slides.map((slide, index) => {
+            const isActive = index === activeIndex;
+            return (
+              <button
+                key={slide.src}
+                type="button"
+                onClick={() => setActiveIndex(index)}
+                aria-label={`Show background scene ${index + 1} of ${slides.length}`}
+                aria-current={isActive ? 'true' : undefined}
+                className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
+                  isActive
+                    ? 'w-7 bg-gold'
+                    : 'w-2 bg-white/40 hover:bg-white/75'
+                }`}
+              />
+            );
+          })}
+        </div>
+      )}
     </section>
   );
 }

@@ -2,6 +2,23 @@
 
 All notable project milestones are recorded here.
 
+### Added (Hero Background Slideshow)
+- Upgraded `HeroSection` to smoothly crossfade between 4 curated high-resolution lifestyle images (`src/config/brand.js` → `heroImages`: Furniture interior, Real Estate duplex, Automobiles, Gadgets workspace) every `5.5s` with clickable indicator dots and `prefers-reduced-motion` support.
+
+### Changed (TV & Bikes)
+- Replaced Electronics TV with Samsung QLED Smart TV (`electronics-samsung-qled-tv.jpg`, `Starting from ₦70,000`).
+- Added Honda Sport Scooter and TVS Commuter Bike to Automobiles (`autos-honda-scooter.jpg`, `autos-tvs-bike.jpg`).
+
+### Changed (Furniture Expansion)
+- Replaced Custom Wood Wardrobe with glossy blush pink wardrobe (`furniture-pink-wardrobe.jpg`, `Starting from ₦50,000`).
+- Added 8 modern TV console / media wall showcase designs under `public/images/furniture/`.
+
+### Changed (Automobiles Refresh)
+- Replaced Automobiles images with 7 unique vehicle showcase photos under `public/images/automobiles/` (Lexus RX 350, Mercedes-Benz GLC, Mercedes-Benz CLE, Toyota Camry, Modern Toyota SUV, Honda Civic, Subaru Forester; skipped duplicate white GLC upload).
+
+### Changed (Real Estate)
+- Replaced placeholder Real Estate images with 9 real property photos under `public/images/real-estate/` — all 6 categories now use authentic local photography.
+
 ## [2.0.0] — Rebrand to Dogare E-Commerce & Dark/Light Theme Switch (2026-12-28)
 ### Added
 - Extracted transparent **Dogare** cyan & gold `D` shopping-bag emblem (`public/images/branding/dogare-d-mark.png`) and updated site favicon.
