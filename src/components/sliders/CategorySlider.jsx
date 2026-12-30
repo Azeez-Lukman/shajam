@@ -158,8 +158,8 @@ export function CategorySlider({ category }) {
                 onClick={() => setCurrentIndex(idx)}
                 aria-label={`Show ${category.name} slide ${idx + 1} of ${maxIndex + 1}`}
                 aria-current={isActive ? 'true' : undefined}
-                className={`h-2 rounded-full transition-all duration-200 cursor-pointer ${
-                  isActive ? 'w-7 bg-gold' : 'w-2 bg-white/25 hover:bg-white/50'
+                className={`h-2 w-2 rounded-full transition-colors duration-200 cursor-pointer ${
+                  isActive ? 'bg-gold' : 'bg-[#94A3B8]/65 hover:bg-[#64748B]'
                 }`}
               />
             );

@@ -121,10 +121,10 @@ export function HeroSection() {
                 onClick={() => setActiveIndex(index)}
                 aria-label={`Show background scene ${index + 1} of ${slides.length}`}
                 aria-current={isActive ? 'true' : undefined}
-                className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
+                className={`h-2 w-2 rounded-full transition-colors duration-300 cursor-pointer ${
                   isActive
-                    ? 'w-7 bg-gold'
-                    : 'w-2 bg-white/40 hover:bg-white/75'
+                    ? 'bg-gold'
+                    : 'bg-[#94A3B8]/70 hover:bg-[#CBD5E1]'
                 }`}
               />
             );
