@@ -29,7 +29,7 @@ export function BrandLogo({ className = '', showSubtext = true }) {
         </span>
         {showSubtext && (
           <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.14em] text-gold sm:text-[10px]">
-            E-Commerce
+            Marketplace
           </span>
         )}
       </span>

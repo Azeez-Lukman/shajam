@@ -146,30 +146,6 @@ export function CategorySlider({ category }) {
         </div>
       </div>
 
-      {/* Position Dots */}
-      {maxIndex > 0 && (
-        <div
-          className="mt-6 flex items-center justify-center gap-2"
-          aria-label={`${category.name} slide positions`}
-        >
-          {Array.from({ length: maxIndex + 1 }).map((_, idx) => {
-            const isActive = idx === currentIndex;
-            return (
-              <button
-                key={idx}
-                type="button"
-                onClick={() => setCurrentIndex(idx)}
-                aria-label={`Show ${category.name} slide ${idx + 1} of ${maxIndex + 1}`}
-                aria-current={isActive ? 'true' : undefined}
-                className={`h-2 w-2 rounded-full transition-colors duration-200 cursor-pointer ${
-                  isActive ? 'bg-gold' : 'bg-[#94A3B8]/65 hover:bg-[#64748B]'
-                }`}
-              />
-            );
-          })}
-        </div>
-      )}
-
       <ImageLightbox
         items={category.items}
         categoryName={category.name}
