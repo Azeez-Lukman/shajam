@@ -2,6 +2,10 @@
 
 All notable project milestones are recorded here.
 
+### Added (Taller Frames & Full-Screen Lightbox)
+- Enlarged product image frames in `ProductCard` from `aspect-[4/3]` to `aspect-[4/5] sm:aspect-square` so portrait and square photos fit naturally, especially on mobile.
+- Added `src/components/sliders/ImageLightbox.jsx` — clickable, full-screen, swipeable image viewer scoped per category with keyboard arrows, `Escape` / click-to-close, counter, and direct WhatsApp CTA.
+
 ### Added (Hero Background Slideshow)
 - Upgraded `HeroSection` to smoothly crossfade between 4 curated high-resolution lifestyle images (`src/config/brand.js` → `heroImages`: Furniture interior, Real Estate duplex, Automobiles, Gadgets workspace) every `5.5s` with clickable indicator dots and `prefers-reduced-motion` support.
 

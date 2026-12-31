@@ -1,20 +1,33 @@
-import { MessageCircle } from 'lucide-react';
+import { Maximize2, MessageCircle } from 'lucide-react';
 import { buildProductWhatsAppUrl } from '../../utils/whatsapp';
 import { SafeImage } from '../ui/SafeImage';
 
-export function ProductCard({ item, categoryMessage }) {
+export function ProductCard({ item, categoryMessage, onImageClick }) {
   const enquiryUrl = buildProductWhatsAppUrl(categoryMessage, item.title);
 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-surface transition-colors duration-200 hover:border-gold/45">
       <div className="p-3 pb-0">
-        <SafeImage
-          src={item.image}
-          alt={item.alt}
-          aspectClass="aspect-[4/3]"
-          className="rounded-xl"
-          imgClassName="group-hover:scale-[1.03]"
-        />
+        <button
+          type="button"
+          onClick={onImageClick}
+          aria-label={`View full-size photo of ${item.title}`}
+          className="relative block w-full overflow-hidden rounded-xl cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+        >
+          <SafeImage
+            src={item.image}
+            alt={item.alt}
+            aspectClass="aspect-[4/5] sm:aspect-square"
+            className="rounded-xl"
+            imgClassName="group-hover:scale-[1.03]"
+          />
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B1622]/70 text-white opacity-80 backdrop-blur-xs transition-opacity duration-200 group-hover:opacity-100"
+          >
+            <Maximize2 className="h-4 w-4" />
+          </span>
+        </button>
       </div>
 
       <div className="flex flex-1 flex-col p-5">

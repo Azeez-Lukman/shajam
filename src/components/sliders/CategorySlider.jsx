@@ -3,6 +3,7 @@ import { MessageCircle } from 'lucide-react';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { ProductCard } from './ProductCard';
 import { SliderControls } from './SliderControls';
+import { ImageLightbox } from './ImageLightbox';
 
 function getVisibleCount() {
   if (typeof window === 'undefined') return 3;
@@ -14,6 +15,7 @@ function getVisibleCount() {
 export function CategorySlider({ category }) {
   const [visibleCount, setVisibleCount] = useState(getVisibleCount);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [lightboxIndex, setLightboxIndex] = useState(null);
   const touchStartX = useRef(null);
 
   const totalItems = category.items.length;
@@ -128,7 +130,7 @@ export function CategorySlider({ category }) {
           className="flex -mx-2.5 transition-transform duration-300 ease-out will-change-transform"
           style={{ transform: `translate3d(${translateXPercent}%, 0, 0)` }}
         >
-          {category.items.map((item) => (
+          {category.items.map((item, idx) => (
             <div
               key={item.id}
               className="shrink-0 px-2.5"
@@ -137,6 +139,7 @@ export function CategorySlider({ category }) {
               <ProductCard
                 item={item}
                 categoryMessage={category.whatsappMessage}
+                onImageClick={() => setLightboxIndex(idx)}
               />
             </div>
           ))}
@@ -166,6 +169,15 @@ export function CategorySlider({ category }) {
           })}
         </div>
       )}
+
+      <ImageLightbox
+        items={category.items}
+        categoryName={category.name}
+        categoryMessage={category.whatsappMessage}
+        activeIndex={lightboxIndex}
+        onChangeIndex={setLightboxIndex}
+        onClose={() => setLightboxIndex(null)}
+      />
     </article>
   );
 }
