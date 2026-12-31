@@ -49,7 +49,18 @@ html[data-theme="light"] .bg-navy\/70 {
 }
 
 html[data-theme="light"] .bg-navy\/60 {
-  background-color: #F8FAFC;
+  background-color: #F4F6F9;
+}
+
+/* Crisp elevated white product cards inside light category containers */
+html[data-theme="light"] .product-card {
+  background-color: #FFFFFF;
+  border-color: rgba(11, 22, 34, 0.1);
+  box-shadow: 0 2px 10px rgba(11, 22, 34, 0.05);
+}
+html[data-theme="light"] .product-card:hover {
+  border-color: rgba(245, 201, 0, 0.75);
+  box-shadow: 0 8px 24px rgba(11, 22, 34, 0.09);
 }
 
 /* Keep Hero legible & dramatic over the photo in both themes */

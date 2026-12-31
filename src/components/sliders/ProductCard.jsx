@@ -6,8 +6,8 @@ export function ProductCard({ item, categoryMessage, onImageClick }) {
   const enquiryUrl = buildProductWhatsAppUrl(categoryMessage, item.title);
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-surface transition-colors duration-200 hover:border-gold/45">
-      <div className="p-3 pb-0">
+    <article className="product-card group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-surface transition-all duration-200 hover:border-gold/45">
+      <div className="p-2.5 pb-0">
         <button
           type="button"
           onClick={onImageClick}
@@ -23,7 +23,7 @@ export function ProductCard({ item, categoryMessage, onImageClick }) {
           />
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B1622]/70 text-white opacity-80 backdrop-blur-xs transition-opacity duration-200 group-hover:opacity-100"
+            className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B1622]/65 text-white opacity-0 backdrop-blur-xs transition-opacity duration-200 group-hover:opacity-100"
           >
             <Maximize2 className="h-4 w-4" />
           </span>
