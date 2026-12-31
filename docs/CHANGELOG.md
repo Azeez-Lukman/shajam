@@ -2,6 +2,25 @@
 
 All notable project milestones are recorded here.
 
+### Changed (Hero Local Slideshow & Furniture Order)
+- Replaced external Unsplash hero slides with the 4 best-fitting local high-resolution category images (`re-cantilever-residence.jpg`, `furn-charcoal-sectional.jpg`, `elec-mivi-soundbar.jpg`, `re-emerald-frame-villa.jpg`).
+- Reordered Furniture so hero sofas, beds, and dining lead, with both TV consoles positioned cleanly in the middle.
+
+### Changed (Gadgets Refresh)
+- Replaced Gadgets gallery with 9 new studio photos (`gad-*.jpg`: iPhone Pro Lineup, iPhone Collection, Samsung Galaxy Z Fold, HP Laptop Trio, HP Slim Laptop, Modern Everyday Laptop, PlayStation 5 Console, PlayStation Black Edition, PlayStation Crimson Edition).
+
+### Changed (Furniture Curated Refresh)
+- Retained black channel-tufted bed frame plus two standout TV consoles (`Black Marble Luxury Media Wall`, `Fluted Wood & Marble TV Console`).
+- Replaced remaining Furniture items with 9 new studio photos (`furn-*.jpg`).
+
+### Changed (Electronics Refresh)
+- Replaced Electronics gallery with 9 new studio photos (`elec-*.jpg`: Toshiba 4K Smart TV, Smart Roku TV, Split Air Conditioner, Portable Air Cooler, Soundbar & Subwoofer System, Home Cinema Soundbar Set, Surround Home Theatre System, Standing Pedestal Fan, Compact Table Fan).
+
+### Changed (Marketplace Branding, Real Estate & Home Appliances Refresh)
+- Updated remaining `E-Commerce` / `ecommerce` references to `Marketplace` across `brand.js`, `AboutSection.jsx`, `services.js`, `index.html`, and `package.json`.
+- Replaced Real Estate gallery with 7 new modern property photos (`re-*.jpg`).
+- Replaced Home Appliances gallery with 8 new studio appliance photos (`ha-*.jpg`).
+
 ### Added (Taller Frames & Full-Screen Lightbox)
 - Enlarged product image frames in `ProductCard` from `aspect-[4/3]` to `aspect-[4/5] sm:aspect-square` so portrait and square photos fit naturally, especially on mobile.
 - Added `src/components/sliders/ImageLightbox.jsx` — clickable, full-screen, swipeable image viewer scoped per category with keyboard arrows, `Escape` / click-to-close, counter, and direct WhatsApp CTA.

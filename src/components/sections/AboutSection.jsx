@@ -35,7 +35,7 @@ export function AboutSection() {
             />
             <div className="mt-6 space-y-4 text-base leading-relaxed text-slate sm:text-lg">
               <p>
-                Dogare E-Commerce brings multiple product categories under
+                Dogare Marketplace brings multiple product categories under
                 one roof, making it easier to discover products and opportunities
                 that match your needs and preferences.
               </p>
